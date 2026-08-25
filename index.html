@@ -45,6 +45,7 @@ h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-hei
 .hero .sub{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
 .hero p{margin-top:20px;color:var(--ink-soft);max-width:520px}
 .hero-img{border-radius:6px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(47,42,38,.5)}
+.hero-quote{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;font-style:italic;line-height:1.4;color:var(--ink);max-width:520px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-block;padding:13px 26px;border-radius:2px;font-size:15px;font-weight:400;text-decoration:none;transition:.18s;border:1px solid var(--accent)}
 .btn-a{background:var(--accent);color:#fff}
@@ -57,14 +58,6 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .stitle{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
 .lead{color:var(--ink-soft);max-width:620px;margin-bottom:40px}
 
-#master{border-top:0;padding-top:56px;padding-bottom:56px}
-.master{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
-.master-photo{border-radius:6px;overflow:hidden;box-shadow:0 16px 36px -28px rgba(47,42,38,.55)}
-.master-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
-.master h2{margin-bottom:16px}
-.master p{color:var(--ink-soft);margin-bottom:14px}
-.master .name{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
-@media(max-width:860px){.master{grid-template-columns:1fr;gap:26px}}
 
 /* УСЛУГИ */
 .services{display:grid;gap:0;background:var(--card);border-top:1px solid var(--line);border-left:1px solid var(--line);grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
@@ -115,7 +108,6 @@ footer .fine{margin-top:14px;font-size:12.5px;line-height:1.6}
   <div class="wrap">
     <div class="brand">Артур<em>парикмахер-колорист</em></div>
     <nav>
-      <a href="#master">Мастер</a>
       <a href="#services">Услуги</a>
       <a href="#works">Работы</a>
       <a href="#reviews">Отзывы</a>
@@ -125,35 +117,20 @@ footer .fine{margin-top:14px;font-size:12.5px;line-height:1.6}
   </div>
 </header>
 
-<section id="master" class="reveal">
-  <div class="wrap">
-    <div class="master">
-      <div class="master-photo"><img src="artur.jpg" alt="Артур, парикмахер-колорист"></div>
-      <div>
-        <div class="name">Мастер</div>
-        <h2 class="stitle">Артур</h2>
-        <p>Парикмахер-колорист, работаю в Ярославле с 2014 года, принимаю в салоне «Нелля» на Тутаевском шоссе.</p>
-        <p>Выполняю все виды окрашиваний, включая трендовые и любой сложности, и работаю только на профессиональных материалах. Регулярно учусь: на стене ВКонтакте - фото с семинаров и сертификаты.</p>
-        <p>«Брюнетки, блондинки, экстремальные окрашивания - всё это украшение человека. Рад видеть каждого из вас в моём кресле».</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <div class="hero">
   <div class="wrap">
     <div>
       <div class="sub">Ярославль · с 2014 года</div>
       <h1>Цвет, который<br>вам идёт</h1>
-      <p>Меня зовут Артур, я парикмахер-колорист. Выполняю все виды окрашиваний, включая трендовые и сложные, работаю на профессиональных материалах. Принимаю в салоне «Нелля» на Тутаевском шоссе.</p>
-      <p>Для консультации можно прислать фото ваших волос и желаемого результата - отвечу на все вопросы до записи.</p>
+      <p>Меня зовут Артур, я парикмахер-колорист. Выполняю все виды окрашиваний, включая трендовые и любой сложности, работаю только на профессиональных материалах. Принимаю в салоне «Нелля» на Тутаевском шоссе.</p>
+      <p>Регулярно учусь: на стене ВКонтакте - фото с семинаров и сертификаты. Для консультации можно прислать фото ваших волос и желаемого результата, отвечу на все вопросы до записи.</p>
+      <p class="hero-quote">«Брюнетки, блондинки, экстремальные окрашивания - всё это украшение человека. Рад видеть каждого из вас в моём кресле».</p>
       <div class="cta">
         <a class="btn btn-a" href="https://vk.me/id719123042" target="_blank" rel="noopener">Написать во ВКонтакте</a>
         <a class="btn btn-b" href="tel:+79696440006">+7 969 644-00-06</a>
       </div>
     </div>
-    <div class="hero-img"><img src="blond-silver.jpg" alt="Окрашивание в холодный блонд, работа мастера"></div>
-  </div>
+    <div class="hero-img"><img src="artur.jpg" alt="Артур, парикмахер-колорист, Ярославль"></div>
 </div>
 
 <section id="services" class="reveal">
