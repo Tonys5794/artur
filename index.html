@@ -57,6 +57,14 @@ section{padding:72px 0;border-top:1px solid var(--line)}
 .stitle{font-size:clamp(28px,4vw,42px);margin-bottom:12px}
 .lead{color:var(--ink-soft);max-width:620px;margin-bottom:40px}
 
+.master{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.master-photo{border-radius:6px;overflow:hidden;box-shadow:0 16px 36px -28px rgba(47,42,38,.55)}
+.master-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 20%}
+.master h2{margin-bottom:16px}
+.master p{color:var(--ink-soft);margin-bottom:14px}
+.master .name{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+@media(max-width:860px){.master{grid-template-columns:1fr;gap:26px}}
+
 /* УСЛУГИ */
 .services{display:grid;gap:0;background:var(--card);border-top:1px solid var(--line);border-left:1px solid var(--line);grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
 .srv{padding:26px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -106,6 +114,7 @@ footer .fine{margin-top:14px;font-size:12.5px;line-height:1.6}
   <div class="wrap">
     <div class="brand">Артур<em>парикмахер-колорист</em></div>
     <nav>
+      <a href="#master">Мастер</a>
       <a href="#services">Услуги</a>
       <a href="#works">Работы</a>
       <a href="#reviews">Отзывы</a>
@@ -130,6 +139,21 @@ footer .fine{margin-top:14px;font-size:12.5px;line-height:1.6}
     <div class="hero-img"><img src="blond-silver.jpg" alt="Окрашивание в холодный блонд, работа мастера"></div>
   </div>
 </div>
+
+<section id="master" class="reveal">
+  <div class="wrap">
+    <div class="master">
+      <div class="master-photo"><img src="artur.jpg" alt="Артур, парикмахер-колорист"></div>
+      <div>
+        <div class="name">Мастер</div>
+        <h2 class="stitle">Артур</h2>
+        <p>Во ВКонтакте — Татул Мартиросян. Парикмахер-колорист, работаю в Ярославле с 2014 года, принимаю в салоне «Нелля» на Тутаевском шоссе.</p>
+        <p>Выполняю все виды окрашиваний, включая трендовые и любой сложности, и работаю только на профессиональных материалах. Регулярно учусь: на стене ВКонтакте — фото с семинаров и сертификаты.</p>
+        <p>«Брюнетки, блондинки, экстремальные окрашивания — всё это украшение человека. Рад видеть каждого из вас в моём кресле».</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="services" class="reveal">
   <div class="wrap">
